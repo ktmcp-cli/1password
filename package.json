@@ -1,0 +1,27 @@
+{
+  "name": "@ktmcp-cli/1password",
+  "version": "1.0.0",
+  "description": "Production-ready CLI for 1Password Secrets/Connect API - Kill The MCP",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "1password": "bin/1password.js"
+  },
+  "keywords": ["1password", "cli", "api", "ktmcp", "secrets", "vault"],
+  "author": "KTMCP",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "axios": "^1.6.7",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "conf": "^12.0.0"
+  },
+  "engines": { "node": ">=18.0.0" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ktmcp-cli/1password.git"
+  },
+  "homepage": "https://killthemcp.com/1password-cli",
+  "bugs": { "url": "https://github.com/ktmcp-cli/1password/issues" }
+}
